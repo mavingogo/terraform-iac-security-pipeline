@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Exclude local dependency and provider directories"
+paths = [
+  '''(^|/)\.venv/''',
+  '''(^|/)\.terraform/'''
+]
